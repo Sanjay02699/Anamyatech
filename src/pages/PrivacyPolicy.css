@@ -1,0 +1,312 @@
+.privacy-page {
+  width: 100%;
+}
+
+/* ===== Hero Section ===== */
+.privacy-hero {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.privacy-hero-content h1 {
+  font-size: 2.8rem;
+  margin: 0 0 0.5rem;
+  font-weight: 800;
+}
+
+.privacy-hero-content p {
+  font-size: 0.95rem;
+  color: #aaa;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+/* ===== Content Section ===== */
+.privacy-content {
+  padding: 3rem 2rem;
+  background: white;
+}
+
+.policy-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ===== Policy Intro ===== */
+.policy-intro {
+  background: linear-gradient(135deg, #f9f9f9, #f0f0f0);
+  padding: 2rem;
+  border-radius: 10px;
+  border-left: 4px solid #00d4ff;
+  margin-bottom: 3rem;
+}
+
+.intro-text {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #555;
+  margin: 0 0 1.5rem;
+}
+
+.intro-text:last-child {
+  margin-bottom: 0;
+}
+
+/* ===== Policy Sections ===== */
+.policy-section {
+  margin-bottom: 3.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #eee;
+}
+
+.policy-section:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.policy-section h2 {
+  font-size: 1.8rem;
+  color: #1a1a1a;
+  margin: 0 0 1.5rem;
+  font-weight: 700;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #00d4ff;
+}
+
+.policy-section h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 1.5rem 0 0.75rem;
+  font-weight: 700;
+}
+
+.policy-section p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #555;
+  margin: 0 0 1rem;
+}
+
+.policy-section p:last-of-type {
+  margin-bottom: 0;
+}
+
+/* ===== Lists ===== */
+.policy-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 1.5rem;
+}
+
+.policy-list li {
+  padding: 0.6rem 0 0.6rem 1.8rem;
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  position: relative;
+}
+
+.policy-list li:before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #00d4ff;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.policy-list strong {
+  color: #1a1a1a;
+  font-weight: 700;
+}
+
+/* ===== Contact Box ===== */
+.contact-box {
+  background-color: #f9f9f9;
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  margin: 1.5rem 0;
+}
+
+.contact-box p {
+  margin: 0 0 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.contact-box p:last-child {
+  margin-bottom: 0;
+}
+
+.contact-box a {
+  color: #00d4ff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 600;
+}
+
+.contact-box a:hover {
+  color: #0099cc;
+  text-decoration: underline;
+}
+
+/* ===== Links in Content ===== */
+.policy-section a {
+  color: #00d4ff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.policy-section a:hover {
+  color: #0099cc;
+  text-decoration: underline;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 1024px) {
+  .privacy-hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .policy-container {
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .privacy-page {
+    padding: 0 1rem;
+  }
+
+  .privacy-hero {
+    padding: 3rem 1.5rem;
+  }
+
+  .privacy-hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .privacy-content {
+    padding: 2rem 1rem;
+  }
+
+  .policy-container {
+    padding: 0;
+  }
+
+  .policy-intro {
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .intro-text {
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+  }
+
+  .policy-section {
+    margin-bottom: 2.5rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .policy-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .policy-section h3 {
+    font-size: 1.05rem;
+    margin-top: 1.25rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .policy-section p {
+    font-size: 0.9rem;
+  }
+
+  .policy-list li {
+    padding: 0.5rem 0 0.5rem 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  .contact-box {
+    padding: 1.5rem;
+    margin: 1.25rem 0;
+  }
+
+  .contact-box p {
+    margin: 0 0 1rem;
+    font-size: 0.9rem;
+  }
+
+  .contact-box p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .privacy-hero {
+    padding: 2rem 1rem;
+  }
+
+  .privacy-hero-content h1 {
+    font-size: 1.5rem;
+  }
+
+  .privacy-hero-content p {
+    font-size: 0.85rem;
+  }
+
+  .privacy-content {
+    padding: 1.5rem 1rem;
+  }
+
+  .policy-intro {
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .intro-text {
+    font-size: 0.85rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .policy-section {
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .policy-section h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+  }
+
+  .policy-section h3 {
+    font-size: 0.95rem;
+    margin-top: 1rem;
+  }
+
+  .policy-section p {
+    font-size: 0.85rem;
+  }
+
+  .policy-list li {
+    padding: 0.4rem 0 0.4rem 1.5rem;
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+
+  .contact-box {
+    padding: 1.25rem;
+  }
+
+  .contact-box p {
+    font-size: 0.85rem;
+  }
+}
